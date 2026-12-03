@@ -1,0 +1,72 @@
+{
+  "skillId": "free-svg",
+  "outputBasenamePattern": "figureN",
+  "tracerPath": "scripts/free-svg.py",
+  "geometryCacheSchema": 4,
+  "illustratorGeometryCacheSchema": 3,
+  "textManifestSchema": "1.0",
+  "ordinaryBatchMin": 20,
+  "ordinaryBatchMax": 50,
+  "complexPointThreshold": 320,
+  "maxBatchPoints": 2200,
+  "slideMarginPoints": 18,
+  "windowsStepDelayMs": 8,
+  "visibilityRule": "remove-exact-duplicates-only",
+  "drawingOrder": "literal-source-paint-order-back-to-front",
+  "preexistingObjects": "preserve",
+  "network": "offline-conversion",
+  "storage": "local-only",
+  "backends": {
+    "windows": "editable-ooxml-saved-pptx",
+    "macos": "editable-ooxml-saved-pptx",
+    "wps": "experimental",
+    "illustratorWindows": "live-com",
+    "illustratorMacos": "applescript-jsx-unverified"
+  },
+  "powerPointCompatibility": {
+    "windows": [
+      "2016",
+      "2019",
+      "2021",
+      "LTSC 2021",
+      "LTSC 2024",
+      "Microsoft 365 desktop"
+    ],
+    "macos": [
+      "2019",
+      "2021",
+      "2024",
+      "Microsoft 365 desktop"
+    ],
+    "notYearLocked": true
+  },
+  "installation": {
+    "autoDetectRuntime": true,
+    "autoInstallDependencies": true,
+    "environmentScope": "per-user",
+    "environmentDirectory": "~/.codex/venvs/free-svg",
+    "setupEntry": "scripts/local_runtime.py",
+    "lockFile": "requirements.lock",
+    "lockMismatch": "reject-incompatible-pins; reconcile-installed-versions-unless-no-setup",
+    "receiptRecordsPackages": true,
+    "autoSelectBackend": true,
+    "pythonVersionRange": ">=3.12",
+    "testedPython": "3.12",
+    "runtimeDirectory": "~/.codex/skill-runtimes/free-svg",
+    "storageRootOverride": "FREE_SVG_HOME",
+    "defaultStorageRoot": "~/.codex",
+    "environmentRelativeToRoot": "venvs/free-svg",
+    "toolsRelativeToRoot": "skill-runtimes/free-svg",
+    "requirePreparedEnvironment": "FREE_SVG_NO_SETUP=1",
+    "statusArgument": "--status",
+    "lockArgument": "--lock",
+    "lockWriteArgument": "--lock-write",
+    "storageRootNormalization": "trim-quotes-expand-tilde",
+    "tools": [
+      "tracer",
+      "rapidocr-onnx",
+      "native-export"
+    ]
+  },
+  "compoundPaths": "preserve-contours-and-holes"
+}

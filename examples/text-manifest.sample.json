@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "source_canvas": { "width": 600, "height": 400 },
+  "text_elements": [
+    {
+      "id": "label-1",
+      "content": "Control",
+      "source_bbox": [72, 86, 96, 26],
+      "x": 72,
+      "y": 106,
+      "coordinate_space": "pixels",
+      "font_size": 22,
+      "font_size_space": "pixels",
+      "font_family": "Arial",
+      "font_weight": "bold",
+      "font_style": "normal",
+      "fill": "#111111",
+      "text_anchor": "start",
+      "rotation": 0,
+      "line_height": 1.2,
+      "paint_order": 9999
+    },
+    {
+      "id": "label-2",
+      "content": "Treated",
+      "source_bbox": [440, 300, 90, 24],
+      "x": 440,
+      "y": 318,
+      "coordinate_space": "pixels",
+      "font_size": 20,
+      "font_size_space": "pixels",
+      "font_family": "Arial",
+      "font_weight": "normal",
+      "font_style": "normal",
+      "fill": "#333333",
+      "text_anchor": "start",
+      "rotation": 0,
+      "line_height": 1.2,
+      "paint_order": 9999
+    }
+  ]
+}

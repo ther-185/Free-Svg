@@ -1,0 +1,3 @@
+interface:
+  display_name: "Free-Svg"
+  short_description: "Trace PNG figures to SVG and export native shapes"

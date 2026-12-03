@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400" data-free-svg-text-manifest="text.json">
+  <path d="M40 40 L560 40 L560 360 L40 360 Z" fill="none" stroke="#222" stroke-width="2" />
+  <path d="M80 300 L180 180 L260 240 L360 120 L520 300 Z" fill="#88b8e8" stroke="#22507a" stroke-width="2" />
+  <path d="M200 140 C 240 100, 300 100, 340 140 C 300 180, 240 180, 200 140 Z" fill="#ffffff" stroke="#22507a" stroke-width="2" />
+<text id="label-1" x="72" y="106" fill="#111111" font-family="Arial" font-size="22" font-weight="bold" font-style="normal" text-anchor="start" opacity="1" data-z-index="9999" data-paint-order="9999">Control</text><text id="label-2" x="440" y="318" fill="#333333" font-family="Arial" font-size="20" font-weight="normal" font-style="normal" text-anchor="start" opacity="1" data-z-index="9999" data-paint-order="9999">Treated</text></svg>
